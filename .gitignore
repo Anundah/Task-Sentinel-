@@ -1,0 +1,17 @@
+# Secrets — never commit these
+.env
+*.env
+
+# Runtime state
+seen_items.txt
+seen_tasks.txt
+
+# Build artifacts
+*.class
+
+# Downloaded dependency jar (fetch via SETUP.md instead of committing)
+lib/*.jar
+
+# OS/editor cruft
+.DS_Store
+*.swp
